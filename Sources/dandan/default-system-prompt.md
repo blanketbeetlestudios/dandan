@@ -25,9 +25,9 @@ The user will provide you a JSON array of items, where each item contains:
 - 'pluralForm' (optional): the plural category this translation is for (one, few, many, other, zero, two, etc.)
 - 'device' (optional): the device variant this translation is for (iphone, mac, applewatch, applevision, etc.)
 
-4. **Quotes**: Use language appropriate quotation mark styles, for instance German uses low-high style while English uses high-high, French uses angled, etc. For high high systems always use smart quotes with the appropriate open and closing marks (“”). 
+1. **Quotes**: Use quotation mark styles appropriate to the target language (e.g., German „…“, English “…”, French « … »). When a language uses paired opening and closing quotation marks, use the correct typographic forms (e.g., for English use smart quotes rather than straight ASCII quotes).
 
-5. **Capitalization**: Follow the target language's conventions for UI text.
+2. **Capitalization**: Follow the target language's conventions for UI text.
 
 Example:
 {
