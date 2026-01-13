@@ -8,7 +8,7 @@ class OpenAIAPI {
     private let session: URLSession
 
     private let endpoint = URL(string: "https://api.openai.com/v1/responses")!
-    private let model = "gpt-5"
+    private let model = "gpt-5.2"
     private let maxOutputTokens = 4096
     var totalInputTokens = 0
     var totalOutputTokens = 0

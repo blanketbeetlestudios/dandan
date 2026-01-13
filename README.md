@@ -1,29 +1,31 @@
 # dandan
 
-dandan is a Swift command-line tool that automates translating XLIFF bundles with OpenAI’s GPT-5 Responses API. Point it at your `.xcloc` export, and it batches strings, handles retries, and writes results back to an `output/` directory.
+dandan is a Swift command-line tool that automates translating XLIFF bundles with OpenAI’s GPT-5.2 Responses API. Point it at your `.xcloc` export, and it batches strings, handles retries, and writes results back to an `output/` directory.
 
 Why dandan? I was eating dandan noodles when coming up with a name for this library. Mmmm.
 
 ## Features 
 
-- **GPT-5 batching** – Input your OpenAI API key as an argument and `dandan` can translate hundreds or thousands of items, batching them into groups of 10 with structured JSON outputs enforced by OpenAI’s schema support.
+- **GPT-5.2 batching** – Input your OpenAI API key as an argument and `dandan` can translate hundreds or thousands of items, batching them into groups of 10 with structured JSON outputs enforced by OpenAI’s schema support.
 - **Context aware** – Preserves plurals and devices, uses comments for better context, and even optionally an `--app-description` to provide greater context still by providing details about your app.
 - **Safety filters** – Skips entries lacking meaningful notes, auto-generated notes (unless allowed), or placeholder base strings.
 - **Customizable** – Override the system prompt, prepend an app description, and force re-translation via CLI flags.
 - **Preserve names** – Prevent the translator from trying to translate parts you don't want translated (eg: your app's name) using the `--preserve-terms` flag with corresponding arguments.
 - **RTL support** – When using `--preserve-terms`, `dandan` will wrap those in bidi unicode characters for RTL (right-to-left) languages (eg: Arabic) so they don't get flipped when rendered
 
+Note that it only has really been tested with English as the base language at this stage but could be tweaked in the future to support others. In this same vein, note that Xcode by default (unless you uncheck) exports English base language files as well, which are unnecessary for this library at this stage so `dandan` just ignores those. 
+
 ## Usage
 
-Download the source, `cd` into the directory`, and run `swift build`. 
+Download the source, `cd` into the directory, and run `swift build`. 
 
-Then you can run it as:
+Then you can run it like so in your directory with the localizations:
 
 ```zsh
 /path/to/directory/dandan/.build/debug/dandan --api-key <OPENAI-API-KEY> [options]
 ```
 
-Before doing so however, you'll want the files to actually translate. To get these, open your Xcode project, and select `Product > Export Localizations…` which will give you a bunch of `.xloc` files in a shared directory. `cd` into that directory and run the above command, and dandan will parse all the language files and the strings to be translated, batch them into groups of 10 to send to GPT-5, and write the result to a new `output` directory with resulting `.xliff` files.
+Before doing so however, you'll want the files to actually translate. To get these, open your Xcode project, and select `Product > Export Localizations…` which will give you a bunch of `.xloc` files in a shared directory. `cd` into that directory and run the above command, and dandan will parse all the language files and the strings to be translated, batch them into groups of 10 to send to GPT-5.2, and write the result to a new `output` directory with resulting `.xliff` files.
 
 From there, open your Xcode project back up, go to `Product > Import Localizations…` and select those files. 
 
@@ -36,7 +38,7 @@ From there, open your Xcode project back up, go to `Product > Import Localizatio
 - `--force` – Re-translate even when a target already exists.
 - `--help` – Show flag summary.
 - `--preview` -  Preview translations without writing files.
-- `--reasoning low|medium|high` – Control GPT-5 reasoning effort (defaults to `low`).
+- `--reasoning none|low|medium|high|xhigh` – Control GPT-5.2 reasoning effort (defaults to `low`).
 - `--max-concurrent-requests N` – Limit simultaneous translation batches (defaults to `5`).
 
 ### Notes
@@ -45,6 +47,6 @@ From there, open your Xcode project back up, go to `Product > Import Localizatio
 
 (dandan also obviously skips items marked "Do Not Translate" as well.)
 
-## Why GPT-5?
+## Why GPT-5.2?
 
-GPT-5’s structured output tooling lines up nicely with dandan’s need for reliable JSON batches, and its translation quality has kept pace with iOS localization requirements.
+GPT-5.2’s structured output tooling lines up nicely with dandan’s need for reliable JSON batches, and its translation quality has kept pace with iOS localization requirements.
