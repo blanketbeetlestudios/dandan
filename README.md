@@ -53,6 +53,10 @@ Xcode `.xcstrings` files don’t encode plural rules for a language unless that 
 
 GPT-5.2’s structured output tooling lines up nicely with dandan’s need for reliable JSON batches, and its translation quality has kept pace with iOS localization requirements.
 
+## Key uniqueness
+
+`dandan` operates on each `xcstrings` file separately so string keys only have to be unique to a specific `xcstrings` file (no need to be globally unique).
+
 ## Why edit xcstrings directly?
 
 `dandan` edits the `xcstrings` files directly in place. It originally started out by having Xcode export the `xcloc` directories for each language, then would find the inner `xliff` files, translate those, and then get you to re-import the `xliff` files back into Xcode. 
