@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(Darwin)
+import Darwin
+#endif
 
 struct Dandan {
     private static let warningColorStart = "\u{001B}[33m"
@@ -6,6 +9,8 @@ struct Dandan {
     private static let successColorStart = "\u{001B}[32m"
     private static let accentColorStart = "\u{001B}[34m"
     private static let infoColorStart = "\u{001B}[34m"
+    private static let errorColorStart = "\u{001B}[31m"
+    private static let clearLine = "\u{001B}[2K"
     private static let usageText = """
 Usage: dandan --api-key <key> [options]
 
@@ -30,6 +35,16 @@ General:
 
     private static func printSuccess(_ message: String) {
         print("\(successColorStart)\(message)\(warningColorReset)")
+    }
+
+    private static func printError(_ message: String) {
+        print("\(errorColorStart)\(message)\(warningColorReset)")
+    }
+
+    private static func printProgress(_ lineOne: String, _ lineTwo: String) {
+        let moveCursorUp = "\u{001B}[1A"
+        print("\r\(clearLine)\(lineOne)\n\(clearLine)\(lineTwo)\(moveCursorUp)", terminator: "")
+        fflush(stdout)
     }
 
     private static func printUsage() {
@@ -160,7 +175,7 @@ General:
         }
 
         if let description = appDescription, !description.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
-            systemPrompt = "App Context: \(description)\n\n" + systemPrompt
+            systemPrompt = "The following describes the app the strings to be translated comes from. Use it to infer context, meaning, and terminology. Do not include it in the translated output: \(description)\n\n" + systemPrompt
         }
 
         do {
@@ -207,6 +222,133 @@ General:
         }
     }
 
+    private static func findXCStringsFiles(at rootURL: URL, fileManager: FileManager) throws -> [URL] {
+        let skipDirectories: Set<String> = [
+            ".git",
+            ".build",
+            "DerivedData",
+            "Pods",
+            "Carthage",
+            ".xcworkspace",
+            ".xcuserdata",
+            ".swiftpm"
+        ]
+
+        var files: [URL] = []
+        let enumerator = fileManager.enumerator(
+            at: rootURL,
+            includingPropertiesForKeys: [.isDirectoryKey],
+            options: [.skipsHiddenFiles],
+            errorHandler: { _, _ in true }
+        )
+
+        while let entry = enumerator?.nextObject() as? URL {
+            let resourceValues = try entry.resourceValues(forKeys: [.isDirectoryKey])
+            if resourceValues.isDirectory == true {
+                if skipDirectories.contains(entry.lastPathComponent) {
+                    enumerator?.skipDescendants()
+                }
+                continue
+            }
+
+            if entry.pathExtension == "xcstrings" {
+                files.append(entry)
+            }
+        }
+
+        return files
+    }
+
+    private static func discoverKnownRegions(at rootURL: URL, fileManager: FileManager) throws -> Set<String> {
+        var regions = Set<String>()
+
+        let enumerator = fileManager.enumerator(
+            at: rootURL,
+            includingPropertiesForKeys: [.isDirectoryKey],
+            options: [.skipsHiddenFiles],
+            errorHandler: { _, _ in true }
+        )
+
+        while let entry = enumerator?.nextObject() as? URL {
+            let resourceValues = try entry.resourceValues(forKeys: [.isDirectoryKey])
+            if resourceValues.isDirectory == true {
+                if entry.lastPathComponent == ".git"
+                    || entry.lastPathComponent == ".build"
+                    || entry.lastPathComponent == "DerivedData"
+                    || entry.lastPathComponent == "Pods"
+                    || entry.lastPathComponent == "Carthage"
+                    || entry.lastPathComponent == ".xcworkspace"
+                    || entry.lastPathComponent == ".xcuserdata"
+                    || entry.lastPathComponent == ".swiftpm" {
+                    enumerator?.skipDescendants()
+                }
+                continue
+            }
+
+            if entry.lastPathComponent == "project.pbxproj",
+               entry.path.contains(".xcodeproj") {
+                let contents = try String(contentsOf: entry, encoding: .utf8)
+                regions.formUnion(extractKnownRegions(from: contents))
+            }
+        }
+
+        return regions
+    }
+
+    private static func extractKnownRegions(from contents: String) -> Set<String> {
+        var regions = Set<String>()
+        let pattern = "knownRegions\\s*=\\s*\\(([^\\)]*)\\);"
+
+        guard let regex = try? NSRegularExpression(pattern: pattern, options: [.dotMatchesLineSeparators]) else {
+            return regions
+        }
+
+        let nsContents = contents as NSString
+        let matches = regex.matches(in: contents, range: NSRange(location: 0, length: nsContents.length))
+
+        for match in matches {
+            guard match.numberOfRanges > 1 else { continue }
+            let block = nsContents.substring(with: match.range(at: 1))
+            for part in block.split(separator: ",") {
+                let trimmed = part.trimmingCharacters(in: .whitespacesAndNewlines)
+                let cleaned = trimmed.trimmingCharacters(in: CharacterSet(charactersIn: "\""))
+                if !cleaned.isEmpty {
+                    regions.insert(cleaned)
+                }
+            }
+        }
+
+        return regions
+    }
+
+    private static func loadPluralCategories(at rootURL: URL) -> [String: [String]]? {
+        guard let pluralsURL = Bundle.module.url(forResource: "locale-plurals", withExtension: "json") else {
+            printWarning("locale-plurals.json was not found in the bundle.")
+            return nil
+        }
+
+        do {
+            let data = try Data(contentsOf: pluralsURL)
+            let json = try JSONSerialization.jsonObject(with: data, options: [])
+            guard let rawMap = json as? [String: Any] else {
+                printWarning("locale-plurals.json exists but is not a valid JSON object.")
+                return nil
+            }
+
+            var map: [String: [String]] = [:]
+            for (key, value) in rawMap {
+                if let array = value as? [String] {
+                    map[key] = array
+                }
+            }
+
+            return map.isEmpty ? nil : map
+        } catch {
+            printWarning("Failed to read locale-plurals.json: \(error.localizedDescription)")
+            return nil
+        }
+    }
+
     static func run(
         apiKey: String,
         systemPrompt: String,
@@ -223,95 +365,142 @@ General:
 
         let runModeDescription = previewMode ? "preview (no writes)" : "write"
         print("Starting to translate. Mode: \(runModeDescription), reasoning: \(reasoningEffort), max concurrent requests: \(maxConcurrentRequests).")
+        print()
 
-        let contents = try fileManager.contentsOfDirectory(at: currentURL, includingPropertiesForKeys: nil)
-        let xclocDirs = contents.filter { $0.hasDirectoryPath && $0.pathExtension == "xcloc" }
-
-        guard !xclocDirs.isEmpty else {
-            print("No .xcloc directories found")
+        let xcstringsFiles = try findXCStringsFiles(at: currentURL, fileManager: fileManager)
+        guard !xcstringsFiles.isEmpty else {
+            print("No .xcstrings files found")
             return
         }
 
-        var allParsers: [(language: String, parser: XliffParser, units: [TranslationUnit])] = []
+        print("Found \(xcstringsFiles.count) .xcstrings file(s):")
+        for file in xcstringsFiles {
+            let relativePath = file.path.replacingOccurrences(of: currentURL.path + "/", with: "")
+            print("  • \(relativePath)")
+        }
 
-        for xclocDir in xclocDirs {
-            let localizedContentsURL = xclocDir.appendingPathComponent("Localized Contents")
-            let xliffFiles = try fileManager.contentsOfDirectory(at: localizedContentsURL, includingPropertiesForKeys: nil)
-                .filter { $0.pathExtension == "xliff" }
+        let knownRegions = try discoverKnownRegions(at: currentURL, fileManager: fileManager)
+        let pluralCategoriesByLocale = loadPluralCategories(at: currentURL)
 
-            for xliffFile in xliffFiles {
-                let parser = try XliffParser(fileURL: xliffFile)
+        var documents: [XCStringsDocument] = []
+        var languagesFromFiles = Set<String>()
+        var supportedFiles: [URL] = []
 
-                if parser.language == "en" {
+        for file in xcstringsFiles {
+            do {
+                let document = try XCStringsDocument(fileURL: file)
+                documents.append(document)
+                languagesFromFiles.formUnion(document.existingLocalizationLanguages())
+                supportedFiles.append(file)
+            } catch let error as XCStringsError {
+                switch error {
+                case .unsupportedVersion(let found):
+                    let foundDescription = found?.isEmpty == false ? found! : "missing"
+                    printError("❌ Unsupported xcstrings version \(foundDescription) (expected 1.1). Skipping \(file.lastPathComponent).")
                     continue
-                }
-
-                let units = try parser.findTranslationUnits(force: forceRetranslate)
-                if !units.isEmpty {
-                    allParsers.append((language: parser.language, parser: parser, units: units))
+                default:
+                    throw error
                 }
             }
         }
 
-        let languages = allParsers.map { $0.language }
-        let totalUnits = allParsers.reduce(0) { $0 + $1.units.count }
+        guard !supportedFiles.isEmpty else {
+            print("No supported .xcstrings files found (expected version 1.1).")
+            return
+        }
 
-        print("There are \(languages.count) languages to be translated: \(languages.joined(separator: ", ")), with \(totalUnits) total strings to be translated.")
+        print()
+        print("Processing \(supportedFiles.count) supported .xcstrings file(s).")
+        for document in documents {
+            let relativePath = document.fileURL.path.replacingOccurrences(of: currentURL.path + "/", with: "")
+            print("  • Scanning \(relativePath)")
+        }
+        print()
 
-        let openAIAPI = OpenAIAPI(apiKey: apiKey, systemPrompt: systemPrompt, preservedTerms: preservedTerms, reasoningEffort: reasoningEffort)
-        var totalSkipped = 0
+        var targetLanguages = languagesFromFiles.union(knownRegions)
+        targetLanguages.remove("Base")
 
-        struct ItemWithParser {
+        guard !targetLanguages.isEmpty else {
+            print("No target languages found. Add languages in Xcode (knownRegions) or create localizations.")
+            return
+        }
+
+        struct ItemWithDocument {
             let item: TranslationItem
-            let parser: XliffParser
+            let document: XCStringsDocument
+            let baseKey: String
+            let path: [VariationPathComponent]
             let origin: String
         }
 
-        let allItemsWithParsers: [ItemWithParser] = allParsers.flatMap { (language, parser, units) -> [ItemWithParser] in
-            units.compactMap { unit -> ItemWithParser? in
-                let trimmedNote = unit.note.trimmingCharacters(in: .whitespacesAndNewlines)
-                let origin = unit.fileOriginal ?? parser.fileURL.lastPathComponent
-                let originDescription = origin
+        var allUnits: [(document: XCStringsDocument, unit: XCStringsTranslationUnit)] = []
 
-                if trimmedNote.isEmpty {
-                    printWarning("🟠 Skipping key \(unit.id) (\(language), origin: \(originDescription)) because the context note is empty.")
-                    return nil
+        for document in documents {
+            let perFileTargets = targetLanguages.subtracting(Set([document.sourceLanguage]))
+            if perFileTargets.isEmpty {
+                continue
+            }
+
+            let units = document.findTranslationUnits(
+                targetLanguages: perFileTargets,
+                force: forceRetranslate,
+                pluralCategoriesByLocale: pluralCategoriesByLocale,
+                warningHandler: { message in
+                    printWarning("\(message) (origin: \(document.fileURL.lastPathComponent))")
                 }
+            )
 
-                if !allowAutogeneratedNotes {
-                    if let noteSource = unit.noteSource,
-                       noteSource.caseInsensitiveCompare("auto-generated") == .orderedSame {
-                        printWarning("🟠 Skipping key \(unit.id) (\(language), origin: \(originDescription)) because the context note is auto-generated.")
-                        return nil
-                    }
-                }
-
-                if unit.id == unit.source {
-                    printWarning("🟠 Skipping key \(unit.id) (\(language), origin: \(originDescription)) because the source matches the id meaning a base translation was probably not provided.")
-                    return nil
-                }
-
-                return ItemWithParser(
-                    item: TranslationItem(
-                        key: unit.id,
-                        en: unit.source,
-                        context: trimmedNote,
-                        lang: language,
-                        pluralForm: unit.pluralForm,
-                        device: unit.device
-                    ),
-                    parser: parser,
-                    origin: origin
-                )
+            if !units.isEmpty {
+                allUnits.append(contentsOf: units.map { (document: document, unit: $0) })
             }
         }
 
-        let eligibleItemsCount = allItemsWithParsers.count
-        if totalUnits != eligibleItemsCount {
-            printWarning("Filtered out \(totalUnits - eligibleItemsCount) items lacking sufficient context or placeholder content.")
+        let totalUnits = allUnits.count
+        let languages = Set(allUnits.map { $0.unit.language }).sorted()
+        let includeLanguagePrefix = languages.count > 1
+
+        let languageListDisplay = languages.isEmpty ? "none" : languages.joined(separator: ", ")
+        print("There are \(languages.count) languages to be translated: \(languageListDisplay), with \(totalUnits) total strings to be translated.")
+        let openAIAPI = OpenAIAPI(apiKey: apiKey, systemPrompt: systemPrompt, preservedTerms: preservedTerms, reasoningEffort: reasoningEffort)
+        var totalSkipped = 0
+
+        let allItemsWithDocuments: [ItemWithDocument] = allUnits.compactMap { entry in
+            let unit = entry.unit
+            let trimmedNote = unit.comment.trimmingCharacters(in: .whitespacesAndNewlines)
+            let origin = entry.document.fileURL.lastPathComponent
+
+            if trimmedNote.isEmpty {
+                printWarning("🟠 Skipping key \(unit.key) (\(unit.language), origin: \(origin)) because the context note is empty.")
+                return nil
+            }
+
+            if !allowAutogeneratedNotes && unit.isCommentAutoGenerated {
+                printWarning("🟠 Skipping key \(unit.key) (\(unit.language), origin: \(origin)) because the context note is auto-generated.")
+                return nil
+            }
+
+            return ItemWithDocument(
+                item: TranslationItem(
+                    key: unit.translationKey,
+                    en: unit.source,
+                    context: trimmedNote,
+                    lang: unit.language,
+                    pluralForm: unit.pluralForm,
+                    device: unit.device
+                ),
+                document: entry.document,
+                baseKey: unit.key,
+                path: unit.path,
+                origin: origin
+            )
         }
 
-        let batches = allItemsWithParsers.chunked(into: 10)
+        let eligibleItemsCount = allItemsWithDocuments.count
+        if totalUnits != eligibleItemsCount {
+            printWarning("Filtered out \(totalUnits - eligibleItemsCount) items lacking sufficient context or with auto-generated notes.")
+        }
+
+        let batches = allItemsWithDocuments.chunked(into: 10)
 
         let rtlLanguagePrefixes: Set<String> = [
             "ar", "fa", "he", "ur", "ps", "dv", "ku", "syr", "ug", "yi", "arc"
@@ -358,7 +547,7 @@ General:
             private var completed: Int = 0
             private let total: Int
             private let barWidth = 20
-            private let labelWidth = 24
+            private var completedBatchIndices: [Int] = []
 
             init(total: Int) {
                 self.total = max(total, 0)
@@ -368,12 +557,11 @@ General:
                 _ outcome: BatchOutcome,
                 accentColorStart: String,
                 warningColorReset: String,
-                infoColorStart: String,
-                batchLabel: String,
-                statusWord: String
-            ) -> (String, [BatchOutcome]) {
+                infoColorStart: String
+            ) -> (String, String, [BatchOutcome]) {
                 outcomes.append(outcome)
                 completed += 1
+                completedBatchIndices.append(outcome.index + 1)
 
                 let progressRatio = total == 0 ? 1.0 : min(1.0, max(0.0, Double(completed) / Double(total)))
                 let percentage = Int(progressRatio * 100.0 + 0.5)
@@ -382,11 +570,11 @@ General:
                 let emptySegment = String(repeating: "░", count: max(0, barWidth - filledSegment.count))
                 let percentageText = "\(infoColorStart)\(percentage)%\(warningColorReset)"
                 let barText = "[\(accentColorStart)\(filledSegment)\(warningColorReset)\(emptySegment)]"
-                let paddedLabel = batchLabel.padding(toLength: labelWidth, withPad: " ", startingAt: 0)
-                let statusComponent = statusWord.isEmpty ? "" : " \(statusWord)"
-                let progressLine = "\(paddedLabel)\(statusComponent) \(barText) \(percentageText)"
+                let batchList = completedBatchIndices.map { String($0) }.joined(separator: ", ")
+                let progressLine = "Progress \(barText) \(percentageText)"
+                let completedLine = "Completed \(completed)/\(total) batches: \(batchList)"
 
-                return (progressLine, outcomes)
+                return (progressLine, completedLine, outcomes)
             }
         }
 
@@ -460,6 +648,10 @@ General:
         let tracker = ProgressTracker(total: batchWorks.count)
         var batchOutcomes: [BatchOutcome] = []
 
+        var printedProgress = false
+        if !batchWorks.isEmpty {
+            print()
+        }
         for windowStart in stride(from: 0, to: batchWorks.count, by: maxConcurrentBatches) {
             let window = batchWorks[windowStart..<Swift.min(windowStart + maxConcurrentBatches, batchWorks.count)]
 
@@ -474,26 +666,22 @@ General:
                 }
 
                 for await outcome in group {
-                    let statusWord: String
-                    switch outcome.result {
-                    case .success:
-                        statusWord = ""
-                    case .failure:
-                        statusWord = "failed"
-                    }
-                    let batchLabel = "Batch \(outcome.index + 1) of \(batchWorks.count)"
-                    let (line, currentOutcomes) = await tracker.record(
+                    let (progressLine, completedLine, currentOutcomes) = await tracker.record(
                         outcome,
                         accentColorStart: accentColorStart,
                         warningColorReset: warningColorReset,
-                        infoColorStart: infoColorStart,
-                        batchLabel: batchLabel,
-                        statusWord: statusWord
+                        infoColorStart: infoColorStart
                     )
-                    print(line)
+                    printProgress(progressLine, completedLine)
+                    printedProgress = true
                     batchOutcomes = currentOutcomes
                 }
             }
+        }
+
+        if printedProgress {
+            print()
+            print()
         }
 
         batchOutcomes.sort { $0.index < $1.index }
@@ -507,8 +695,8 @@ General:
                     printWarning("🟠 Warning: OpenAI returned \(translations.count) translations, but \(batch.count) were requested in this batch. Expect some items to remain untranslated; check the follow-up warnings for details.")
                 }
 
-                var remainingByIdentifier = Dictionary(grouping: batch) { itemWithParser in
-                    TranslationIdentifier(key: itemWithParser.item.key, lang: itemWithParser.item.lang)
+                var remainingByIdentifier = Dictionary(grouping: batch) { itemWithDocument in
+                    TranslationIdentifier(key: itemWithDocument.item.key, lang: itemWithDocument.item.lang)
                 }
 
                 for translation in translations {
@@ -519,14 +707,14 @@ General:
                         continue
                     }
 
-                    let itemWithParser = queue.removeFirst()
+                    let itemWithDocument = queue.removeFirst()
                     if queue.isEmpty {
                         remainingByIdentifier.removeValue(forKey: identifier)
                     } else {
                         remainingByIdentifier[identifier] = queue
                     }
 
-                    let sourceText = itemWithParser.item.en
+                    let sourceText = itemWithDocument.item.en
                     let termsInSource = preservedTerms.filter { !$0.isEmpty && sourceText.contains($0) }
                     let originalTranslation = translation.translation
 
@@ -534,7 +722,7 @@ General:
                         let missingTerms = termsInSource.filter { !originalTranslation.contains($0) }
                         if !missingTerms.isEmpty {
                             let termList = missingTerms.joined(separator: ", ")
-                            printWarning("🟠 Preserved term(s) \(termList) missing in translation for key \(translation.key) (\(translation.lang), origin: \(itemWithParser.origin)). Leaving previous value untouched.")
+                            printWarning("🟠 Preserved term(s) \(termList) missing in translation for key \(translation.key) (\(translation.lang), origin: \(itemWithDocument.origin)). Leaving previous value untouched.")
 
                             totalSkipped += 1
                             continue
@@ -550,9 +738,15 @@ General:
                         }
                     }
 
-                    try itemWithParser.parser.applyTranslation(
-                        key: translation.key,
-                        origin: itemWithParser.origin,
+                    if previewMode {
+                        let languagePrefix = includeLanguagePrefix ? "[\(translation.lang)] " : ""
+                        print("\(languagePrefix)\(itemWithDocument.item.en) -> \(finalTranslation)")
+                    }
+
+                    try itemWithDocument.document.applyTranslation(
+                        entryKey: itemWithDocument.baseKey,
+                        language: translation.lang,
+                        path: itemWithDocument.path,
                         translation: finalTranslation
                     )
                 }
@@ -573,26 +767,24 @@ General:
             }
         }
 
+        var filesWritten = 0
         if !previewMode {
-            let outputDir = currentURL.appendingPathComponent("output")
-            try fileManager.createDirectory(at: outputDir, withIntermediateDirectories: true)
-
-            for (language, parser, _) in allParsers {
-                let outputFile = outputDir.appendingPathComponent("\(language).xliff")
-                try parser.write(to: outputFile)
+            for document in documents where document.hasChanges {
+                try document.write()
+                filesWritten += 1
             }
-
         }
 
         let totalTranslated = eligibleItemsCount - totalSkipped
         let cost = openAIAPI.calculateCost()
 
-        let languageList = languages.joined(separator: ", ")
+        let languageList = languages.isEmpty ? "none" : languages.joined(separator: ", ")
         let summaryLines: [String] = [
             "✓ COMPLETE",
             previewMode ? "Preview mode - no files written." : nil,
             "Completed languages: \(languageList)",
             "Translated items: \(totalTranslated)",
+            previewMode ? nil : "xcstrings files updated: \(filesWritten)",
             "Estimated cost: ~$\(String(format: "%.4f", cost))",
             "Input tokens: \(openAIAPI.totalInputTokens)",
             "Output tokens: \(openAIAPI.totalOutputTokens)"
@@ -616,7 +808,7 @@ General:
 
         if totalSkipped > 0 {
             print()
-            printWarning("⚠️ \(totalSkipped) items were skipped due to parsing failures. Consider running again.")
+            printWarning("⚠️ \(totalSkipped) items were skipped due to processing errors or validation checks. Consider running again.")
         }
     }
 }

@@ -14,6 +14,7 @@ Prioritize matching the translations with how Apple translates words/phrases acr
    DO NOT translate, modify, or reorder these placeholders unless the target language's grammar requires reordering (e.g., Japanese putting last name before first name). When reordering is necessary, maintain the exact placeholder format.
 
 2. **Pluralization**: Some entries will have a "pluralForm" field (one, few, many, other, zero, two, etc.). Translate according to the specific plural form for the target language. Different languages have different plural rules - respect them.
+   - The English text may come from a different plural category; always use the provided "pluralForm" to choose the correct target-language inflection even if the English looks singular or plural.
 
 3. **Device Variations**: Some entries will have a "device" field (iphone, mac, applewatch, applevision, etc.). Translate appropriately for the device context (e.g., "Tap" for iPhone, "Click" for Mac).
 

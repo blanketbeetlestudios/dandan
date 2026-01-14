@@ -1,0 +1,8248 @@
+{
+  "aa": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ab": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ace": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ach": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ada": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ady": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ae": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "aeb": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "af": [
+    "one",
+    "other"
+  ],
+  "af-NA": [
+    "one",
+    "other"
+  ],
+  "af-ZA": [
+    "one",
+    "other"
+  ],
+  "afh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "agq": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "agq-CM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ain": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ain-JP": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ak": [
+    "one",
+    "other"
+  ],
+  "ak-GH": [
+    "one",
+    "other"
+  ],
+  "akk": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "akz": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ale": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "aln": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "alt": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "am": [
+    "one",
+    "other"
+  ],
+  "am-ET": [
+    "one",
+    "other"
+  ],
+  "an": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ang": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "anp": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "apw": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "apw-US": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-001": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-AE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-BH": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-DJ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-DZ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-EG": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-EH": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-ER": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-IL": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-IQ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-JO": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-KM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-KW": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-LB": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-LY": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-MA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-MR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-OM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-PS": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-QA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-SA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-SD": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-SO": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-SS": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-SY": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-TD": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-TN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ar-YE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "arc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "arn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "arn-CL": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "aro": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "arp": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "arq": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ars": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "arw": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ary": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "arz": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "as": [
+    "one",
+    "other"
+  ],
+  "as-IN": [
+    "one",
+    "other"
+  ],
+  "asa": [
+    "one",
+    "other"
+  ],
+  "asa-TZ": [
+    "one",
+    "other"
+  ],
+  "ase": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ast": [
+    "one",
+    "other"
+  ],
+  "ast-ES": [
+    "one",
+    "other"
+  ],
+  "av": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "avk": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "awa": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ay": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "az": [
+    "one",
+    "other"
+  ],
+  "az-AZ": [
+    "one",
+    "other"
+  ],
+  "az-Cyrl": [
+    "one",
+    "other"
+  ],
+  "az-Cyrl-AZ": [
+    "one",
+    "other"
+  ],
+  "ba": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ba-RU": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bal": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ban": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bar": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bas": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bas-CM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bax": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bbc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bbj": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "be": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "be-BY": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "bej": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bem": [
+    "one",
+    "other"
+  ],
+  "bem-ZM": [
+    "one",
+    "other"
+  ],
+  "ber": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ber-Latn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ber-Latn-MA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ber-Tfng": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ber-Tfng-MA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bew": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bez": [
+    "one",
+    "other"
+  ],
+  "bez-TZ": [
+    "one",
+    "other"
+  ],
+  "bfd": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bfq": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bg": [
+    "one",
+    "other"
+  ],
+  "bg-BG": [
+    "one",
+    "other"
+  ],
+  "bgc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bgc-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bgn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bho": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bho-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bi": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bik": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bin": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bjn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bkm": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bla": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "blo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "blo-BJ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bm": [
+    "other"
+  ],
+  "bm-ML": [
+    "other"
+  ],
+  "bn": [
+    "one",
+    "other"
+  ],
+  "bn-BD": [
+    "one",
+    "other"
+  ],
+  "bn-IN": [
+    "one",
+    "other"
+  ],
+  "bo": [
+    "other"
+  ],
+  "bo-CN": [
+    "other"
+  ],
+  "bo-IN": [
+    "other"
+  ],
+  "bpy": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bqi": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "br": [
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "br-FR": [
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bra": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "brh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "brx": [
+    "one",
+    "other"
+  ],
+  "brx-IN": [
+    "one",
+    "other"
+  ],
+  "bs": [
+    "one",
+    "few",
+    "other"
+  ],
+  "bs-BA": [
+    "one",
+    "few",
+    "other"
+  ],
+  "bs-Cyrl": [
+    "one",
+    "few",
+    "other"
+  ],
+  "bs-Cyrl-BA": [
+    "one",
+    "few",
+    "other"
+  ],
+  "bss": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bua": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bug": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "bum": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "byn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "byn-ER": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "byv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ca": [
+    "one",
+    "other"
+  ],
+  "ca-AD": [
+    "one",
+    "other"
+  ],
+  "ca-ES": [
+    "one",
+    "other"
+  ],
+  "ca-FR": [
+    "one",
+    "other"
+  ],
+  "ca-IT": [
+    "one",
+    "other"
+  ],
+  "cad": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "car": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cay": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cch": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ccp": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ccp-BD": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ccp-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ce": [
+    "one",
+    "other"
+  ],
+  "ce-RU": [
+    "one",
+    "other"
+  ],
+  "ceb": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ceb-PH": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cgg": [
+    "one",
+    "other"
+  ],
+  "cgg-UG": [
+    "one",
+    "other"
+  ],
+  "ch": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "chb": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "chg": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "chk": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "chm": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "chn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cho": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cho-US": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "chp": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "chr": [
+    "one",
+    "other"
+  ],
+  "chr-US": [
+    "one",
+    "other"
+  ],
+  "chy": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cic": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cic-US": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ckb": [
+    "one",
+    "other"
+  ],
+  "ckb-IQ": [
+    "one",
+    "other"
+  ],
+  "ckb-IR": [
+    "one",
+    "other"
+  ],
+  "co": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "co-FR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cop": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cps": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "crh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cs": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "cs-CZ": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "csb": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "csw": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "csw-CA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cu": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cv-RU": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cy": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "cy-GB": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "da": [
+    "one",
+    "other"
+  ],
+  "da-DK": [
+    "one",
+    "other"
+  ],
+  "da-GL": [
+    "one",
+    "other"
+  ],
+  "dak": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dar": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dav": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dav-KE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "de": [
+    "one",
+    "other"
+  ],
+  "de-AT": [
+    "one",
+    "other"
+  ],
+  "de-BE": [
+    "one",
+    "other"
+  ],
+  "de-CH": [
+    "one",
+    "other"
+  ],
+  "de-DE": [
+    "one",
+    "other"
+  ],
+  "de-IT": [
+    "one",
+    "other"
+  ],
+  "de-LI": [
+    "one",
+    "other"
+  ],
+  "de-LU": [
+    "one",
+    "other"
+  ],
+  "del": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "den": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dgr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "din": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dje": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dje-NE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "doi": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "doi-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dsb": [
+    "one",
+    "two",
+    "few",
+    "other"
+  ],
+  "dsb-DE": [
+    "one",
+    "two",
+    "few",
+    "other"
+  ],
+  "dtp": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dua": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dua-CM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dum": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dv-MV": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dyo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dyo-SN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dyu": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "dz": [
+    "other"
+  ],
+  "dz-BT": [
+    "other"
+  ],
+  "dzg": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ebu": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ebu-KE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ee": [
+    "one",
+    "other"
+  ],
+  "ee-GH": [
+    "one",
+    "other"
+  ],
+  "ee-TG": [
+    "one",
+    "other"
+  ],
+  "efi": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "egl": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "egy": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "eka": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "el": [
+    "one",
+    "other"
+  ],
+  "el-CY": [
+    "one",
+    "other"
+  ],
+  "el-GR": [
+    "one",
+    "other"
+  ],
+  "elx": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "en": [
+    "one",
+    "other"
+  ],
+  "en-001": [
+    "one",
+    "other"
+  ],
+  "en-150": [
+    "one",
+    "other"
+  ],
+  "en-AE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "en-AG": [
+    "one",
+    "other"
+  ],
+  "en-AI": [
+    "one",
+    "other"
+  ],
+  "en-AL": [
+    "one",
+    "other"
+  ],
+  "en-AR": [
+    "one",
+    "other"
+  ],
+  "en-AS": [
+    "one",
+    "other"
+  ],
+  "en-AT": [
+    "one",
+    "other"
+  ],
+  "en-AU": [
+    "one",
+    "other"
+  ],
+  "en-BB": [
+    "one",
+    "other"
+  ],
+  "en-BD": [
+    "one",
+    "other"
+  ],
+  "en-BE": [
+    "one",
+    "other"
+  ],
+  "en-BG": [
+    "one",
+    "other"
+  ],
+  "en-BI": [
+    "one",
+    "other"
+  ],
+  "en-BM": [
+    "one",
+    "other"
+  ],
+  "en-BN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "en-BR": [
+    "one",
+    "other"
+  ],
+  "en-BS": [
+    "one",
+    "other"
+  ],
+  "en-BW": [
+    "one",
+    "other"
+  ],
+  "en-BZ": [
+    "one",
+    "other"
+  ],
+  "en-CA": [
+    "one",
+    "other"
+  ],
+  "en-CC": [
+    "one",
+    "other"
+  ],
+  "en-CH": [
+    "one",
+    "other"
+  ],
+  "en-CK": [
+    "one",
+    "other"
+  ],
+  "en-CL": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "en-CM": [
+    "one",
+    "other"
+  ],
+  "en-CN": [
+    "one",
+    "other"
+  ],
+  "en-CO": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "en-CV": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "en-CX": [
+    "one",
+    "other"
+  ],
+  "en-CY": [
+    "one",
+    "other"
+  ],
+  "en-CZ": [
+    "one",
+    "other"
+  ],
+  "en-DE": [
+    "one",
+    "other"
+  ],
+  "en-DG": [
+    "one",
+    "other"
+  ],
+  "en-DK": [
+    "one",
+    "other"
+  ],
+  "en-DM": [
+    "one",
+    "other"
+  ],
+  "en-EE": [
+    "one",
+    "other"
+  ],
+  "en-ER": [
+    "one",
+    "other"
+  ],
+  "en-FI": [
+    "one",
+    "other"
+  ],
+  "en-FJ": [
+    "one",
+    "other"
+  ],
+  "en-FK": [
+    "one",
+    "other"
+  ],
+  "en-FM": [
+    "one",
+    "other"
+  ],
+  "en-FR": [
+    "one",
+    "other"
+  ],
+  "en-GB": [
+    "one",
+    "other"
+  ],
+  "en-GD": [
+    "one",
+    "other"
+  ],
+  "en-GG": [
+    "one",
+    "other"
+  ],
+  "en-GH": [
+    "one",
+    "other"
+  ],
+  "en-GI": [
+    "one",
+    "other"
+  ],
+  "en-GM": [
+    "one",
+    "other"
+  ],
+  "en-GR": [
+    "one",
+    "other"
+  ],
+  "en-GU": [
+    "one",
+    "other"
+  ],
+  "en-GY": [
+    "one",
+    "other"
+  ],
+  "en-HK": [
+    "one",
+    "other"
+  ],
+  "en-HU": [
+    "one",
+    "other"
+  ],
+  "en-ID": [
+    "one",
+    "other"
+  ],
+  "en-IE": [
+    "one",
+    "other"
+  ],
+  "en-IL": [
+    "one",
+    "other"
+  ],
+  "en-IM": [
+    "one",
+    "other"
+  ],
+  "en-IN": [
+    "one",
+    "other"
+  ],
+  "en-IO": [
+    "one",
+    "other"
+  ],
+  "en-JE": [
+    "one",
+    "other"
+  ],
+  "en-JM": [
+    "one",
+    "other"
+  ],
+  "en-JP": [
+    "one",
+    "other"
+  ],
+  "en-KE": [
+    "one",
+    "other"
+  ],
+  "en-KI": [
+    "one",
+    "other"
+  ],
+  "en-KN": [
+    "one",
+    "other"
+  ],
+  "en-KR": [
+    "one",
+    "other"
+  ],
+  "en-KY": [
+    "one",
+    "other"
+  ],
+  "en-LC": [
+    "one",
+    "other"
+  ],
+  "en-LR": [
+    "one",
+    "other"
+  ],
+  "en-LS": [
+    "one",
+    "other"
+  ],
+  "en-LT": [
+    "one",
+    "other"
+  ],
+  "en-LV": [
+    "one",
+    "other"
+  ],
+  "en-MG": [
+    "one",
+    "other"
+  ],
+  "en-MH": [
+    "one",
+    "other"
+  ],
+  "en-MM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "en-MO": [
+    "one",
+    "other"
+  ],
+  "en-MP": [
+    "one",
+    "other"
+  ],
+  "en-MS": [
+    "one",
+    "other"
+  ],
+  "en-MT": [
+    "one",
+    "other"
+  ],
+  "en-MU": [
+    "one",
+    "other"
+  ],
+  "en-MV": [
+    "one",
+    "other"
+  ],
+  "en-MW": [
+    "one",
+    "other"
+  ],
+  "en-MX": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "en-MY": [
+    "one",
+    "other"
+  ],
+  "en-NA": [
+    "one",
+    "other"
+  ],
+  "en-NF": [
+    "one",
+    "other"
+  ],
+  "en-NG": [
+    "one",
+    "other"
+  ],
+  "en-NL": [
+    "one",
+    "other"
+  ],
+  "en-NO": [
+    "one",
+    "other"
+  ],
+  "en-NR": [
+    "one",
+    "other"
+  ],
+  "en-NU": [
+    "one",
+    "other"
+  ],
+  "en-NZ": [
+    "one",
+    "other"
+  ],
+  "en-PG": [
+    "one",
+    "other"
+  ],
+  "en-PH": [
+    "one",
+    "other"
+  ],
+  "en-PK": [
+    "one",
+    "other"
+  ],
+  "en-PL": [
+    "one",
+    "other"
+  ],
+  "en-PN": [
+    "one",
+    "other"
+  ],
+  "en-PR": [
+    "one",
+    "other"
+  ],
+  "en-PT": [
+    "one",
+    "other"
+  ],
+  "en-PW": [
+    "one",
+    "other"
+  ],
+  "en-RU": [
+    "one",
+    "other"
+  ],
+  "en-RW": [
+    "one",
+    "other"
+  ],
+  "en-SA": [
+    "one",
+    "other"
+  ],
+  "en-SB": [
+    "one",
+    "other"
+  ],
+  "en-SC": [
+    "one",
+    "other"
+  ],
+  "en-SD": [
+    "one",
+    "other"
+  ],
+  "en-SE": [
+    "one",
+    "other"
+  ],
+  "en-SG": [
+    "one",
+    "other"
+  ],
+  "en-SH": [
+    "one",
+    "other"
+  ],
+  "en-SI": [
+    "one",
+    "other"
+  ],
+  "en-SK": [
+    "one",
+    "other"
+  ],
+  "en-SL": [
+    "one",
+    "other"
+  ],
+  "en-SS": [
+    "one",
+    "other"
+  ],
+  "en-SX": [
+    "one",
+    "other"
+  ],
+  "en-SZ": [
+    "one",
+    "other"
+  ],
+  "en-TC": [
+    "one",
+    "other"
+  ],
+  "en-TH": [
+    "one",
+    "other"
+  ],
+  "en-TK": [
+    "one",
+    "other"
+  ],
+  "en-TO": [
+    "one",
+    "other"
+  ],
+  "en-TR": [
+    "one",
+    "other"
+  ],
+  "en-TT": [
+    "one",
+    "other"
+  ],
+  "en-TV": [
+    "one",
+    "other"
+  ],
+  "en-TW": [
+    "one",
+    "other"
+  ],
+  "en-TZ": [
+    "one",
+    "other"
+  ],
+  "en-UA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "en-UG": [
+    "one",
+    "other"
+  ],
+  "en-UM": [
+    "one",
+    "other"
+  ],
+  "en-US": [
+    "one",
+    "other"
+  ],
+  "en-US-POSIX": [
+    "one",
+    "other"
+  ],
+  "en-VC": [
+    "one",
+    "other"
+  ],
+  "en-VG": [
+    "one",
+    "other"
+  ],
+  "en-VI": [
+    "one",
+    "other"
+  ],
+  "en-VU": [
+    "one",
+    "other"
+  ],
+  "en-WS": [
+    "one",
+    "other"
+  ],
+  "en-ZA": [
+    "one",
+    "other"
+  ],
+  "en-ZM": [
+    "one",
+    "other"
+  ],
+  "en-ZW": [
+    "one",
+    "other"
+  ],
+  "en_CA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "enm": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "eo": [
+    "one",
+    "other"
+  ],
+  "eo-001": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "es": [
+    "one",
+    "other"
+  ],
+  "es-003": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "es-419": [
+    "one",
+    "other"
+  ],
+  "es-AG": [
+    "one",
+    "other"
+  ],
+  "es-AR": [
+    "one",
+    "other"
+  ],
+  "es-BB": [
+    "one",
+    "other"
+  ],
+  "es-BM": [
+    "one",
+    "other"
+  ],
+  "es-BO": [
+    "one",
+    "other"
+  ],
+  "es-BQ": [
+    "one",
+    "other"
+  ],
+  "es-BR": [
+    "one",
+    "other"
+  ],
+  "es-BS": [
+    "one",
+    "other"
+  ],
+  "es-BZ": [
+    "one",
+    "other"
+  ],
+  "es-CA": [
+    "one",
+    "other"
+  ],
+  "es-CL": [
+    "one",
+    "other"
+  ],
+  "es-CO": [
+    "one",
+    "other"
+  ],
+  "es-CR": [
+    "one",
+    "other"
+  ],
+  "es-CU": [
+    "one",
+    "other"
+  ],
+  "es-CW": [
+    "one",
+    "other"
+  ],
+  "es-DM": [
+    "one",
+    "other"
+  ],
+  "es-DO": [
+    "one",
+    "other"
+  ],
+  "es-EA": [
+    "one",
+    "other"
+  ],
+  "es-EC": [
+    "one",
+    "other"
+  ],
+  "es-ES": [
+    "one",
+    "other"
+  ],
+  "es-GD": [
+    "one",
+    "other"
+  ],
+  "es-GQ": [
+    "one",
+    "other"
+  ],
+  "es-GT": [
+    "one",
+    "other"
+  ],
+  "es-GY": [
+    "one",
+    "other"
+  ],
+  "es-HN": [
+    "one",
+    "other"
+  ],
+  "es-HT": [
+    "one",
+    "other"
+  ],
+  "es-IC": [
+    "one",
+    "other"
+  ],
+  "es-KN": [
+    "one",
+    "other"
+  ],
+  "es-KY": [
+    "one",
+    "other"
+  ],
+  "es-LC": [
+    "one",
+    "other"
+  ],
+  "es-MX": [
+    "one",
+    "other"
+  ],
+  "es-NI": [
+    "one",
+    "other"
+  ],
+  "es-PA": [
+    "one",
+    "other"
+  ],
+  "es-PE": [
+    "one",
+    "other"
+  ],
+  "es-PH": [
+    "one",
+    "other"
+  ],
+  "es-PR": [
+    "one",
+    "other"
+  ],
+  "es-PY": [
+    "one",
+    "other"
+  ],
+  "es-SV": [
+    "one",
+    "other"
+  ],
+  "es-TC": [
+    "one",
+    "other"
+  ],
+  "es-TT": [
+    "one",
+    "other"
+  ],
+  "es-US": [
+    "one",
+    "other"
+  ],
+  "es-UY": [
+    "one",
+    "other"
+  ],
+  "es-VC": [
+    "one",
+    "other"
+  ],
+  "es-VE": [
+    "one",
+    "other"
+  ],
+  "es-VG": [
+    "one",
+    "other"
+  ],
+  "es-VI": [
+    "one",
+    "other"
+  ],
+  "esu": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "et": [
+    "one",
+    "other"
+  ],
+  "et-EE": [
+    "one",
+    "other"
+  ],
+  "eu": [
+    "one",
+    "other"
+  ],
+  "eu-ES": [
+    "one",
+    "other"
+  ],
+  "ewo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ewo-CM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ext": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "fa": [
+    "one",
+    "other"
+  ],
+  "fa-AF": [
+    "one",
+    "other"
+  ],
+  "fa-IR": [
+    "one",
+    "other"
+  ],
+  "fan": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff": [
+    "one",
+    "other"
+  ],
+  "ff-Adlm": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-BF": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-CM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-GH": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-GM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-GN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-GW": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-LR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-MR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-NE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-NG": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-SL": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-Adlm-SN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-BF": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-CM": [
+    "one",
+    "other"
+  ],
+  "ff-GH": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-GM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-GN": [
+    "one",
+    "other"
+  ],
+  "ff-GW": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-LR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-MR": [
+    "one",
+    "other"
+  ],
+  "ff-NE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-NG": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-SL": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ff-SN": [
+    "one",
+    "other"
+  ],
+  "fi": [
+    "one",
+    "other"
+  ],
+  "fi-FI": [
+    "one",
+    "other"
+  ],
+  "fil": [
+    "one",
+    "other"
+  ],
+  "fil-PH": [
+    "one",
+    "other"
+  ],
+  "fit": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "fj": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "fo": [
+    "one",
+    "other"
+  ],
+  "fo-DK": [
+    "one",
+    "other"
+  ],
+  "fo-FO": [
+    "one",
+    "other"
+  ],
+  "fon": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "fr": [
+    "one",
+    "other"
+  ],
+  "fr-BE": [
+    "one",
+    "other"
+  ],
+  "fr-BF": [
+    "one",
+    "other"
+  ],
+  "fr-BI": [
+    "one",
+    "other"
+  ],
+  "fr-BJ": [
+    "one",
+    "other"
+  ],
+  "fr-BL": [
+    "one",
+    "other"
+  ],
+  "fr-CA": [
+    "one",
+    "other"
+  ],
+  "fr-CD": [
+    "one",
+    "other"
+  ],
+  "fr-CF": [
+    "one",
+    "other"
+  ],
+  "fr-CG": [
+    "one",
+    "other"
+  ],
+  "fr-CH": [
+    "one",
+    "other"
+  ],
+  "fr-CI": [
+    "one",
+    "other"
+  ],
+  "fr-CM": [
+    "one",
+    "other"
+  ],
+  "fr-DJ": [
+    "one",
+    "other"
+  ],
+  "fr-DZ": [
+    "one",
+    "other"
+  ],
+  "fr-FR": [
+    "one",
+    "other"
+  ],
+  "fr-GA": [
+    "one",
+    "other"
+  ],
+  "fr-GF": [
+    "one",
+    "other"
+  ],
+  "fr-GN": [
+    "one",
+    "other"
+  ],
+  "fr-GP": [
+    "one",
+    "other"
+  ],
+  "fr-GQ": [
+    "one",
+    "other"
+  ],
+  "fr-HT": [
+    "one",
+    "other"
+  ],
+  "fr-KM": [
+    "one",
+    "other"
+  ],
+  "fr-LU": [
+    "one",
+    "other"
+  ],
+  "fr-MA": [
+    "one",
+    "other"
+  ],
+  "fr-MC": [
+    "one",
+    "other"
+  ],
+  "fr-MF": [
+    "one",
+    "other"
+  ],
+  "fr-MG": [
+    "one",
+    "other"
+  ],
+  "fr-ML": [
+    "one",
+    "other"
+  ],
+  "fr-MQ": [
+    "one",
+    "other"
+  ],
+  "fr-MR": [
+    "one",
+    "other"
+  ],
+  "fr-MU": [
+    "one",
+    "other"
+  ],
+  "fr-NC": [
+    "one",
+    "other"
+  ],
+  "fr-NE": [
+    "one",
+    "other"
+  ],
+  "fr-PF": [
+    "one",
+    "other"
+  ],
+  "fr-PM": [
+    "one",
+    "other"
+  ],
+  "fr-RE": [
+    "one",
+    "other"
+  ],
+  "fr-RW": [
+    "one",
+    "other"
+  ],
+  "fr-SC": [
+    "one",
+    "other"
+  ],
+  "fr-SN": [
+    "one",
+    "other"
+  ],
+  "fr-SY": [
+    "one",
+    "other"
+  ],
+  "fr-TD": [
+    "one",
+    "other"
+  ],
+  "fr-TG": [
+    "one",
+    "other"
+  ],
+  "fr-TN": [
+    "one",
+    "other"
+  ],
+  "fr-VU": [
+    "one",
+    "other"
+  ],
+  "fr-WF": [
+    "one",
+    "other"
+  ],
+  "fr-YT": [
+    "one",
+    "other"
+  ],
+  "frc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "frm": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "fro": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "frp": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "frr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "frs": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "fur": [
+    "one",
+    "other"
+  ],
+  "fur-IT": [
+    "one",
+    "other"
+  ],
+  "fy": [
+    "one",
+    "other"
+  ],
+  "fy-NL": [
+    "one",
+    "other"
+  ],
+  "ga": [
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ga-GB": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ga-IE": [
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gaa": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gaa-GH": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gag": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gan": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gay": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gba": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gbz": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gd": [
+    "one",
+    "two",
+    "few",
+    "other"
+  ],
+  "gd-GB": [
+    "one",
+    "two",
+    "few",
+    "other"
+  ],
+  "gez": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gez-ER": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gez-ET": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gil": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gl": [
+    "one",
+    "other"
+  ],
+  "gl-ES": [
+    "one",
+    "other"
+  ],
+  "glk": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gmh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gn-PY": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "goh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gom": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gon": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gor": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "got": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "grb": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "grc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gsw": [
+    "one",
+    "other"
+  ],
+  "gsw-CH": [
+    "one",
+    "other"
+  ],
+  "gsw-FR": [
+    "one",
+    "other"
+  ],
+  "gsw-LI": [
+    "one",
+    "other"
+  ],
+  "gu": [
+    "one",
+    "other"
+  ],
+  "gu-IN": [
+    "one",
+    "other"
+  ],
+  "guc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gur": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "guz": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "guz-KE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gv": [
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gv-IM": [
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "gwi": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ha": [
+    "one",
+    "other"
+  ],
+  "ha-GH": [
+    "one",
+    "other"
+  ],
+  "ha-NE": [
+    "one",
+    "other"
+  ],
+  "ha-NG": [
+    "one",
+    "other"
+  ],
+  "hai": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "hak": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "haw": [
+    "one",
+    "other"
+  ],
+  "haw-US": [
+    "one",
+    "other"
+  ],
+  "he": [
+    "one",
+    "two",
+    "many",
+    "other"
+  ],
+  "he-IL": [
+    "one",
+    "two",
+    "many",
+    "other"
+  ],
+  "hi": [
+    "one",
+    "other"
+  ],
+  "hi-IN": [
+    "one",
+    "other"
+  ],
+  "hi-Latn": [
+    "one",
+    "other"
+  ],
+  "hi-Latn-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "hif": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "hil": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "hit": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "hmn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "hmn-CN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ho": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "hr": [
+    "one",
+    "few",
+    "other"
+  ],
+  "hr-BA": [
+    "one",
+    "few",
+    "other"
+  ],
+  "hr-HR": [
+    "one",
+    "few",
+    "other"
+  ],
+  "hsb": [
+    "one",
+    "two",
+    "few",
+    "other"
+  ],
+  "hsb-DE": [
+    "one",
+    "two",
+    "few",
+    "other"
+  ],
+  "hsn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ht": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "hu": [
+    "one",
+    "other"
+  ],
+  "hu-HU": [
+    "one",
+    "other"
+  ],
+  "hup": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "hy": [
+    "one",
+    "other"
+  ],
+  "hy-AM": [
+    "one",
+    "other"
+  ],
+  "hz": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ia": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ia-001": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "iba": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ibb": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "id": [
+    "other"
+  ],
+  "id-ID": [
+    "other"
+  ],
+  "ie": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ie-EE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ig": [
+    "other"
+  ],
+  "ig-NG": [
+    "other"
+  ],
+  "ii": [
+    "other"
+  ],
+  "ii-CN": [
+    "other"
+  ],
+  "ik": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ilo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "inh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "io": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "io-001": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "is": [
+    "one",
+    "other"
+  ],
+  "is-IS": [
+    "one",
+    "other"
+  ],
+  "it": [
+    "one",
+    "other"
+  ],
+  "it-CH": [
+    "one",
+    "other"
+  ],
+  "it-IT": [
+    "one",
+    "other"
+  ],
+  "it-SM": [
+    "one",
+    "other"
+  ],
+  "it-VA": [
+    "one",
+    "other"
+  ],
+  "iu": [
+    "one",
+    "two",
+    "other"
+  ],
+  "iu-CA": [
+    "one",
+    "two",
+    "other"
+  ],
+  "izh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ja": [
+    "other"
+  ],
+  "ja-JP": [
+    "other"
+  ],
+  "jam": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "jbo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "jbo-001": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "jgo": [
+    "one",
+    "other"
+  ],
+  "jgo-CM": [
+    "one",
+    "other"
+  ],
+  "jmc": [
+    "one",
+    "other"
+  ],
+  "jmc-TZ": [
+    "one",
+    "other"
+  ],
+  "jpr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "jrb": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "jut": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "jv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "jv-ID": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ka": [
+    "one",
+    "other"
+  ],
+  "ka-GE": [
+    "one",
+    "other"
+  ],
+  "kaa": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kab": [
+    "one",
+    "other"
+  ],
+  "kab-DZ": [
+    "one",
+    "other"
+  ],
+  "kac": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kaj": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kaj-NG": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kam": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kam-KE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kaw": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kbd": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kbl": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kcg": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kcg-NG": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kde": [
+    "other"
+  ],
+  "kde-TZ": [
+    "other"
+  ],
+  "kea": [
+    "other"
+  ],
+  "kea-CV": [
+    "other"
+  ],
+  "ken": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kfo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kg": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kgp": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kgp-BR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kha": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kho": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "khq": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "khq-ML": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "khw": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ki": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ki-KE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kiu": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kj": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kk": [
+    "one",
+    "other"
+  ],
+  "kk-KZ": [
+    "one",
+    "other"
+  ],
+  "kkj": [
+    "one",
+    "other"
+  ],
+  "kkj-CM": [
+    "one",
+    "other"
+  ],
+  "kl": [
+    "one",
+    "other"
+  ],
+  "kl-GL": [
+    "one",
+    "other"
+  ],
+  "kln": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kln-KE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "km": [
+    "other"
+  ],
+  "km-KH": [
+    "other"
+  ],
+  "kmb": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kn": [
+    "one",
+    "other"
+  ],
+  "kn-IN": [
+    "one",
+    "other"
+  ],
+  "ko": [
+    "other"
+  ],
+  "ko-CN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ko-KP": [
+    "other"
+  ],
+  "ko-KR": [
+    "other"
+  ],
+  "koi": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kok": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kok-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kok-Latn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kok-Latn-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kos": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kpe": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kpe-GN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kpe-LR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "krc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kri": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "krj": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "krl": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kru": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ks": [
+    "one",
+    "other"
+  ],
+  "ks-Arab": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ks-Arab-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ks-Deva": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ks-Deva-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ks-IN": [
+    "one",
+    "other"
+  ],
+  "ksb": [
+    "one",
+    "other"
+  ],
+  "ksb-TZ": [
+    "one",
+    "other"
+  ],
+  "ksf": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ksf-CM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ksh": [
+    "zero",
+    "one",
+    "other"
+  ],
+  "ksh-DE": [
+    "zero",
+    "one",
+    "other"
+  ],
+  "ku": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ku-TR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kum": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kut": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kw": [
+    "one",
+    "two",
+    "other"
+  ],
+  "kw-GB": [
+    "one",
+    "two",
+    "other"
+  ],
+  "kxv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kxv-Deva": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kxv-Deva-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kxv-Latn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kxv-Latn-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kxv-Orya": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kxv-Orya-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kxv-Telu": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "kxv-Telu-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ky": [
+    "one",
+    "other"
+  ],
+  "ky-KG": [
+    "one",
+    "other"
+  ],
+  "la": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lad": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lag": [
+    "zero",
+    "one",
+    "other"
+  ],
+  "lag-TZ": [
+    "zero",
+    "one",
+    "other"
+  ],
+  "lah": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lam": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lb": [
+    "one",
+    "other"
+  ],
+  "lb-LU": [
+    "one",
+    "other"
+  ],
+  "lez": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lfn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lg": [
+    "one",
+    "other"
+  ],
+  "lg-UG": [
+    "one",
+    "other"
+  ],
+  "li": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lij": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lij-IT": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "liv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lkt": [
+    "other"
+  ],
+  "lkt-US": [
+    "other"
+  ],
+  "lmo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lmo-IT": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ln": [
+    "one",
+    "other"
+  ],
+  "ln-AO": [
+    "one",
+    "other"
+  ],
+  "ln-CD": [
+    "one",
+    "other"
+  ],
+  "ln-CF": [
+    "one",
+    "other"
+  ],
+  "ln-CG": [
+    "one",
+    "other"
+  ],
+  "lo": [
+    "other"
+  ],
+  "lo-LA": [
+    "other"
+  ],
+  "lol": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "loz": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lrc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lrc-IQ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lrc-IR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lt": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "lt-LT": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "ltg": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lu": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lu-CD": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lua": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lui": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lun": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "luo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "luo-KE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lus": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lut": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "luy": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "luy-KE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lv": [
+    "zero",
+    "one",
+    "other"
+  ],
+  "lv-LV": [
+    "zero",
+    "one",
+    "other"
+  ],
+  "lzh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "lzz": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mad": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "maf": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mag": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mai": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mai-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mak": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "man": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mas": [
+    "one",
+    "other"
+  ],
+  "mas-KE": [
+    "one",
+    "other"
+  ],
+  "mas-TZ": [
+    "one",
+    "other"
+  ],
+  "mde": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mdf": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mdh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mdr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "men": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mer": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mer-KE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mfe": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mfe-MU": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mg": [
+    "one",
+    "other"
+  ],
+  "mg-MG": [
+    "one",
+    "other"
+  ],
+  "mga": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mgh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mgh-MZ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mgo": [
+    "one",
+    "other"
+  ],
+  "mgo-CM": [
+    "one",
+    "other"
+  ],
+  "mh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mi": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mi-NZ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mic": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mic-CA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mid": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mid-IQ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "min": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mis": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mk": [
+    "one",
+    "other"
+  ],
+  "mk-MK": [
+    "one",
+    "other"
+  ],
+  "ml": [
+    "one",
+    "other"
+  ],
+  "ml-IN": [
+    "one",
+    "other"
+  ],
+  "mn": [
+    "one",
+    "other"
+  ],
+  "mn-MN": [
+    "one",
+    "other"
+  ],
+  "mnc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mni": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mni-Beng": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mni-Beng-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mni-Mtei": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mni-Mtei-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "moh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "moh-CA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mos": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mr": [
+    "one",
+    "other"
+  ],
+  "mr-IN": [
+    "one",
+    "other"
+  ],
+  "mrj": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ms": [
+    "other"
+  ],
+  "ms-Arab": [
+    "other"
+  ],
+  "ms-Arab-BN": [
+    "other"
+  ],
+  "ms-Arab-MY": [
+    "other"
+  ],
+  "ms-BN": [
+    "other"
+  ],
+  "ms-ID": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ms-MY": [
+    "other"
+  ],
+  "ms-SG": [
+    "other"
+  ],
+  "mt": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "mt-MT": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "mua": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mua-CM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mus": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mus-US": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mwl": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mwr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mwv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "my": [
+    "other"
+  ],
+  "my-MM": [
+    "other"
+  ],
+  "mye": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "myv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "myv-RU": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mzn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "mzn-IR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "na": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nan": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nap": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "naq": [
+    "one",
+    "two",
+    "other"
+  ],
+  "naq-NA": [
+    "one",
+    "two",
+    "other"
+  ],
+  "nb": [
+    "one",
+    "other"
+  ],
+  "nb-NO": [
+    "one",
+    "other"
+  ],
+  "nb-SJ": [
+    "one",
+    "other"
+  ],
+  "nd": [
+    "one",
+    "other"
+  ],
+  "nd-ZW": [
+    "one",
+    "other"
+  ],
+  "nds": [
+    "one",
+    "other"
+  ],
+  "nds-DE": [
+    "one",
+    "other"
+  ],
+  "nds-NL": [
+    "one",
+    "other"
+  ],
+  "ne": [
+    "one",
+    "other"
+  ],
+  "ne-IN": [
+    "one",
+    "other"
+  ],
+  "ne-NP": [
+    "one",
+    "other"
+  ],
+  "new": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ng": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nia": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "niu": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "njo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nl": [
+    "one",
+    "other"
+  ],
+  "nl-AW": [
+    "one",
+    "other"
+  ],
+  "nl-BE": [
+    "one",
+    "other"
+  ],
+  "nl-BQ": [
+    "one",
+    "other"
+  ],
+  "nl-CW": [
+    "one",
+    "other"
+  ],
+  "nl-NL": [
+    "one",
+    "other"
+  ],
+  "nl-SR": [
+    "one",
+    "other"
+  ],
+  "nl-SX": [
+    "one",
+    "other"
+  ],
+  "nmg": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nmg-CM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nn": [
+    "one",
+    "other"
+  ],
+  "nn-NO": [
+    "one",
+    "other"
+  ],
+  "nnh": [
+    "one",
+    "other"
+  ],
+  "nnh-CM": [
+    "one",
+    "other"
+  ],
+  "nnp": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nnp-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nog": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "non": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nov": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nqo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nqo-GN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nr-ZA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nso": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nso-ZA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nus": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nus-SS": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nv-US": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nwc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ny": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ny-MW": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nym": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nyn": [
+    "one",
+    "other"
+  ],
+  "nyn-UG": [
+    "one",
+    "other"
+  ],
+  "nyo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "nzi": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "oc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "oc-ES": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "oc-FR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "oj": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "om": [
+    "one",
+    "other"
+  ],
+  "om-ET": [
+    "one",
+    "other"
+  ],
+  "om-KE": [
+    "one",
+    "other"
+  ],
+  "or": [
+    "one",
+    "other"
+  ],
+  "or-IN": [
+    "one",
+    "other"
+  ],
+  "os": [
+    "one",
+    "other"
+  ],
+  "os-GE": [
+    "one",
+    "other"
+  ],
+  "os-RU": [
+    "one",
+    "other"
+  ],
+  "osa": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "osa-US": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ota": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "otk": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "oui": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pa": [
+    "one",
+    "other"
+  ],
+  "pa-Arab": [
+    "one",
+    "other"
+  ],
+  "pa-Arab-PK": [
+    "one",
+    "other"
+  ],
+  "pa-Aran-PK": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pa-IN": [
+    "one",
+    "other"
+  ],
+  "pag": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pal": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pam": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pap": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pau": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pcd": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pcm": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pcm-NG": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pdc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pdt": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "peo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pfl": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "phn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pi": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pl": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "pl-PL": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "pms": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pnt": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pon": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pqm": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pqm-CA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "prg": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "prg-PL": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pro": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ps": [
+    "one",
+    "other"
+  ],
+  "ps-AF": [
+    "one",
+    "other"
+  ],
+  "ps-PK": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "pt": [
+    "one",
+    "other"
+  ],
+  "pt-AO": [
+    "one",
+    "other"
+  ],
+  "pt-BR": [
+    "one",
+    "other"
+  ],
+  "pt-CH": [
+    "one",
+    "other"
+  ],
+  "pt-CV": [
+    "one",
+    "other"
+  ],
+  "pt-FR": [
+    "one",
+    "other"
+  ],
+  "pt-GQ": [
+    "one",
+    "other"
+  ],
+  "pt-GW": [
+    "one",
+    "other"
+  ],
+  "pt-LU": [
+    "one",
+    "other"
+  ],
+  "pt-MO": [
+    "one",
+    "other"
+  ],
+  "pt-MZ": [
+    "one",
+    "other"
+  ],
+  "pt-PT": [
+    "one",
+    "other"
+  ],
+  "pt-ST": [
+    "one",
+    "other"
+  ],
+  "pt-TL": [
+    "one",
+    "other"
+  ],
+  "qu": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "qu-BO": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "qu-EC": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "qu-PE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "quc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "qug": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "raj": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "raj-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rap": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rar": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rej": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rej-ID": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rej-Rjng": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rej-Rjng-ID": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rgn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rhg": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rhg-Rohg": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rhg-Rohg-BD": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rhg-Rohg-MM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rif": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rm": [
+    "one",
+    "other"
+  ],
+  "rm-CH": [
+    "one",
+    "other"
+  ],
+  "rn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rn-BI": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ro": [
+    "one",
+    "few",
+    "other"
+  ],
+  "ro-MD": [
+    "one",
+    "few",
+    "other"
+  ],
+  "ro-RO": [
+    "one",
+    "few",
+    "other"
+  ],
+  "rof": [
+    "one",
+    "other"
+  ],
+  "rof-TZ": [
+    "one",
+    "other"
+  ],
+  "rom": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rtm": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ru": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "ru-BY": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "ru-KG": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "ru-KZ": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "ru-MD": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "ru-RU": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "ru-UA": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "rue": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rug": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rup": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rw": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rw-RW": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "rwk": [
+    "one",
+    "other"
+  ],
+  "rwk-TZ": [
+    "one",
+    "other"
+  ],
+  "sa": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sa-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sad": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sah": [
+    "other"
+  ],
+  "sah-RU": [
+    "other"
+  ],
+  "sam": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "saq": [
+    "one",
+    "other"
+  ],
+  "saq-KE": [
+    "one",
+    "other"
+  ],
+  "sas": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sat": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sat-Deva": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sat-Deva-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sat-Olck": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sat-Olck-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "saz": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sba": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sbp": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sbp-TZ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sc-IT": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "scn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "scn-IT": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sco": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sd": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sd-Arab": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sd-Arab-PK": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sd-Deva": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sd-Deva-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sdc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sdh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "se": [
+    "one",
+    "two",
+    "other"
+  ],
+  "se-FI": [
+    "one",
+    "two",
+    "other"
+  ],
+  "se-NO": [
+    "one",
+    "two",
+    "other"
+  ],
+  "se-SE": [
+    "one",
+    "two",
+    "other"
+  ],
+  "see": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "seh": [
+    "one",
+    "other"
+  ],
+  "seh-MZ": [
+    "one",
+    "other"
+  ],
+  "sei": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sel": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ses": [
+    "other"
+  ],
+  "ses-ML": [
+    "other"
+  ],
+  "sg": [
+    "other"
+  ],
+  "sg-CF": [
+    "other"
+  ],
+  "sga": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sgs": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "shi": [
+    "one",
+    "few",
+    "other"
+  ],
+  "shi-MA": [
+    "one",
+    "few",
+    "other"
+  ],
+  "shi-Tfng": [
+    "one",
+    "few",
+    "other"
+  ],
+  "shi-Tfng-MA": [
+    "one",
+    "few",
+    "other"
+  ],
+  "shn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "shu": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "si": [
+    "one",
+    "other"
+  ],
+  "si-LK": [
+    "one",
+    "other"
+  ],
+  "sid": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sjd": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sje": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sju": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sk": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "sk-SK": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "sl": [
+    "one",
+    "two",
+    "few",
+    "other"
+  ],
+  "sl-SI": [
+    "one",
+    "two",
+    "few",
+    "other"
+  ],
+  "sli": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sly": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sm": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sm-AS": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sm-WS": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sma": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "smj": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "smn": [
+    "one",
+    "two",
+    "other"
+  ],
+  "smn-FI": [
+    "one",
+    "two",
+    "other"
+  ],
+  "sms": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sn": [
+    "one",
+    "other"
+  ],
+  "sn-ZW": [
+    "one",
+    "other"
+  ],
+  "snk": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "so": [
+    "one",
+    "other"
+  ],
+  "so-DJ": [
+    "one",
+    "other"
+  ],
+  "so-ET": [
+    "one",
+    "other"
+  ],
+  "so-KE": [
+    "one",
+    "other"
+  ],
+  "so-SO": [
+    "one",
+    "other"
+  ],
+  "sog": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sq": [
+    "one",
+    "other"
+  ],
+  "sq-AL": [
+    "one",
+    "other"
+  ],
+  "sq-MK": [
+    "one",
+    "other"
+  ],
+  "sq-XK": [
+    "one",
+    "other"
+  ],
+  "sr": [
+    "one",
+    "few",
+    "other"
+  ],
+  "sr-BA": [
+    "one",
+    "few",
+    "other"
+  ],
+  "sr-Latn": [
+    "one",
+    "few",
+    "other"
+  ],
+  "sr-Latn-BA": [
+    "one",
+    "few",
+    "other"
+  ],
+  "sr-Latn-ME": [
+    "one",
+    "few",
+    "other"
+  ],
+  "sr-Latn-RS": [
+    "one",
+    "few",
+    "other"
+  ],
+  "sr-Latn-XK": [
+    "one",
+    "few",
+    "other"
+  ],
+  "sr-ME": [
+    "one",
+    "few",
+    "other"
+  ],
+  "sr-RS": [
+    "one",
+    "few",
+    "other"
+  ],
+  "sr-XK": [
+    "one",
+    "few",
+    "other"
+  ],
+  "srn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "srr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ss": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ss-SZ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ss-ZA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ssy": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "st": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "st-LS": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "st-ZA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "stq": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "su": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "su-Latn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "su-Latn-ID": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "suk": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sus": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sux": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "sv": [
+    "one",
+    "other"
+  ],
+  "sv-AX": [
+    "one",
+    "other"
+  ],
+  "sv-FI": [
+    "one",
+    "other"
+  ],
+  "sv-SE": [
+    "one",
+    "other"
+  ],
+  "sw": [
+    "one",
+    "other"
+  ],
+  "sw-CD": [
+    "one",
+    "other"
+  ],
+  "sw-KE": [
+    "one",
+    "other"
+  ],
+  "sw-TZ": [
+    "one",
+    "other"
+  ],
+  "sw-UG": [
+    "one",
+    "other"
+  ],
+  "swb": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "syc": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "syr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "syr-IQ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "syr-SY": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "szl": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "szl-PL": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ta": [
+    "one",
+    "other"
+  ],
+  "ta-IN": [
+    "one",
+    "other"
+  ],
+  "ta-LK": [
+    "one",
+    "other"
+  ],
+  "ta-MY": [
+    "one",
+    "other"
+  ],
+  "ta-SG": [
+    "one",
+    "other"
+  ],
+  "tcy": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "te": [
+    "one",
+    "other"
+  ],
+  "te-IN": [
+    "one",
+    "other"
+  ],
+  "tem": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "teo": [
+    "one",
+    "other"
+  ],
+  "teo-KE": [
+    "one",
+    "other"
+  ],
+  "teo-UG": [
+    "one",
+    "other"
+  ],
+  "ter": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tet": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tg": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tg-TJ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "th": [
+    "other"
+  ],
+  "th-TH": [
+    "other"
+  ],
+  "ti": [
+    "one",
+    "other"
+  ],
+  "ti-ER": [
+    "one",
+    "other"
+  ],
+  "ti-ET": [
+    "one",
+    "other"
+  ],
+  "tig": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tig-ER": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tiv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tk": [
+    "one",
+    "other"
+  ],
+  "tk-TM": [
+    "one",
+    "other"
+  ],
+  "tkl": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tkr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tlh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tli": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tly": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tmh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tn-BW": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tn-ZA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "to": [
+    "other"
+  ],
+  "to-TO": [
+    "other"
+  ],
+  "tog": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tok": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tok-001": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tpi": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tr": [
+    "one",
+    "other"
+  ],
+  "tr-CY": [
+    "one",
+    "other"
+  ],
+  "tr-TR": [
+    "one",
+    "other"
+  ],
+  "tru": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "trv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "trv-TW": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ts": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ts-ZA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tsd": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tsi": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tt": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tt-RU": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ttt": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tum": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tvl": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "twq": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "twq-NE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ty": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tyv": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "tzm": [
+    "one",
+    "other"
+  ],
+  "tzm-MA": [
+    "one",
+    "other"
+  ],
+  "udm": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ug": [
+    "one",
+    "other"
+  ],
+  "ug-CN": [
+    "one",
+    "other"
+  ],
+  "uga": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "uk": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "uk-UA": [
+    "one",
+    "few",
+    "many",
+    "other"
+  ],
+  "umb": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "und": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ur": [
+    "one",
+    "other"
+  ],
+  "ur-Arab": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ur-Arab-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ur-Arab-PK": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ur-IN": [
+    "one",
+    "other"
+  ],
+  "ur-PK": [
+    "one",
+    "other"
+  ],
+  "uz": [
+    "one",
+    "other"
+  ],
+  "uz-Arab": [
+    "one",
+    "other"
+  ],
+  "uz-Arab-AF": [
+    "one",
+    "other"
+  ],
+  "uz-Cyrl": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "uz-Cyrl-UZ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "uz-UZ": [
+    "one",
+    "other"
+  ],
+  "vai": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vai-LR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vai-Latn": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vai-Latn-LR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ve": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ve-ZA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vec": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vec-IT": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vep": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vi": [
+    "other"
+  ],
+  "vi-VN": [
+    "other"
+  ],
+  "vls": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vmf": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vmw": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vmw-MZ": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vot": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vro": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "vun": [
+    "one",
+    "other"
+  ],
+  "vun-TZ": [
+    "one",
+    "other"
+  ],
+  "wa": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "wa-BE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "wae": [
+    "one",
+    "other"
+  ],
+  "wae-CH": [
+    "one",
+    "other"
+  ],
+  "wal": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "wal-ET": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "war": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "was": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "wbp": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "wo": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "wo-SN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "wuu": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "xal": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "xh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "xh-ZA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "xmf": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "xnr": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "xnr-IN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "xog": [
+    "one",
+    "other"
+  ],
+  "xog-UG": [
+    "one",
+    "other"
+  ],
+  "yao": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "yap": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "yav": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "yav-CM": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "ybb": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "yi": [
+    "one",
+    "other"
+  ],
+  "yi-UA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "yo": [
+    "other"
+  ],
+  "yo-BJ": [
+    "other"
+  ],
+  "yo-NG": [
+    "other"
+  ],
+  "yrl": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "yrl-BR": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "yrl-CO": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "yrl-VE": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "yue": [
+    "other"
+  ],
+  "yue-Hans": [
+    "other"
+  ],
+  "yue-Hans-CN": [
+    "other"
+  ],
+  "yue-Hant": [
+    "other"
+  ],
+  "yue-Hant-CN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "yue-Hant-HK": [
+    "other"
+  ],
+  "za": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "za-CN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zap": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zbl": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zea": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zen": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zgh": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zgh-MA": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zh": [
+    "other"
+  ],
+  "zh-HK": [
+    "other"
+  ],
+  "zh-Hans": [
+    "other"
+  ],
+  "zh-Hans-CN": [
+    "other"
+  ],
+  "zh-Hans-HK": [
+    "other"
+  ],
+  "zh-Hans-JP": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zh-Hans-MO": [
+    "other"
+  ],
+  "zh-Hans-MY": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zh-Hans-SG": [
+    "other"
+  ],
+  "zh-Hant": [
+    "other"
+  ],
+  "zh-Hant-CN": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zh-Hant-HK": [
+    "other"
+  ],
+  "zh-Hant-JP": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zh-Hant-MO": [
+    "other"
+  ],
+  "zh-Hant-MY": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zh-Hant-TW": [
+    "other"
+  ],
+  "zu": [
+    "one",
+    "other"
+  ],
+  "zu-ZA": [
+    "one",
+    "other"
+  ],
+  "zun": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zxx": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ],
+  "zza": [
+    "zero",
+    "one",
+    "two",
+    "few",
+    "many",
+    "other"
+  ]
+}

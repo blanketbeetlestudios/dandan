@@ -30,8 +30,9 @@ class OpenAIAPI {
         let formattedTerms = preservedTerms.map { "- \($0)" }.joined(separator: "\n")
         let instruction = """
 
-=== Preserved Terms ===
-Please leave the following substrings exactly as written (case-sensitive). Do not translate, re-order, or change their punctuation:
+## Preserved Terms
+
+Please leave the following substrings exactly as written. If strings seem to be minor variations of these (no spaces, capitalization differences, minor suffixes/prefixes added, etc.) do not modify those either. Do not translate, re-order, or change their punctuation:
 \(formattedTerms)
 """
 

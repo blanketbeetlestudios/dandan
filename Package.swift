@@ -13,7 +13,8 @@ let package = Package(
             dependencies: [],
             path: "Sources/dandan",
             resources: [
-                .copy("default-system-prompt.md")
+                .copy("default-system-prompt.md"),
+                .copy("locale-plurals.json")
             ]
         )
     ]
