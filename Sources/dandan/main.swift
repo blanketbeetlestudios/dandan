@@ -11,6 +11,8 @@ struct Dandan {
     private static let infoColorStart = "\u{001B}[34m"
     private static let errorColorStart = "\u{001B}[31m"
     private static let clearLine = "\u{001B}[2K"
+    private static let hideCursor = "\u{001B}[?25l"
+    private static let showCursor = "\u{001B}[?25h"
     private static let usageText = """
 Usage: dandan --api-key <key> [options]
 
@@ -720,6 +722,11 @@ General:
             }
             let spinnerFrames = ["⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏"]
             let spinnerDelayNanoseconds: UInt64 = 120_000_000
+            if !batchWorks.isEmpty {
+                print(hideCursor, terminator: "")
+                fflush(stdout)
+            }
+
             let spinnerTask: Task<Void, Never>? = batchWorks.isEmpty ? nil : Task {
                 var frameIndex = 0
                 while true {
@@ -758,6 +765,11 @@ General:
 
             if let spinnerTask {
                 await spinnerTask.value
+            }
+
+            if !batchWorks.isEmpty {
+                print(showCursor, terminator: "")
+                fflush(stdout)
             }
 
             if printedProgress {
